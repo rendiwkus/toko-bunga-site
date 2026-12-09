@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rendiwkus.github.io/toko-bunga-site/sitemap.xml
